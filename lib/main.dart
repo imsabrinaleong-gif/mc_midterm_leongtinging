@@ -66,7 +66,7 @@ class Screen2 extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.build, size: 50),
+            Icon(Icons.image, size: 50),
             SizedBox(height: 10),
             Text("Lab Test 1 by Leong Ting Ing Screen 2"),
           ],
